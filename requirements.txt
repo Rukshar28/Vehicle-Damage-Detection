@@ -1,7 +1,7 @@
 streamlit
 tensorflow-cpu>=2.18.0
 keras>=3.13.0
-numpy<2.0
+numpy>=2.0,<3
 pillow
 groq
 python-dotenv
